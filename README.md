@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Online Event Booking (IT433)
 ## Connect Oracle
 1. Install Oracle XE 21c (service XEPDB1) and SQL Developer. For 23ai Free use FREEPDB1.
@@ -48,3 +49,7 @@ Assumptions: RPO <= 5 min, RTO <= 15 min.
 |T11|Same ID, new quantity|Rejected|
 |T12|Staff adds event via API|403|
 |T13|Quantity 0|Rejected|
+=======
+# EeventBooking
+DBMA Project
+>>>>>>> 1a6c83c5ace6055a2ac859d08b7eee76d8b85813
